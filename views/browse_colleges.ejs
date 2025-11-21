@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uniglobe | Discover your perfect college</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="navbar">
+    <a href="/login" class="logo">🌍 Uniglobe</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/browse-colleges" class="active">Browse Colleges</a>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/community">Community</a>
+      <a href="/contact">Contact Us</a>
+    </nav>
+    <div class="nav-right">
+      <p>Discover. <span class="highlight">Learn.</span>Belong.</p>
+      <span class="icon">🎓</span>
+    </div>
+  </header>
+  <main class="main-content">
+    <h1>Discover Colleges</h1>
+    <div class="content">
+      <aside class="filters">
+        <div class="filter-header">
+          <h3>Filters</h3>
+          <a href="/browse-colleges" class="clear">Clear all</a>
+        </div>
+        <div class="filter-section">
+          <h4>Location</h4>
+          <ul>
+            <li><input type="checkbox" class="filter-checkbox" value="United States"> United States</li>
+            <li><input type="checkbox" class="filter-checkbox" value="Canada"> Canada</li>
+            <li><input type="checkbox" class="filter-checkbox" value="United Kingdom"> United Kingdom</li>
+            <li><input type="checkbox" class="filter-checkbox" value="Australia"> Australia</li>
+            <li><input type="checkbox" class="filter-checkbox" value="India"> India</li>
+          </ul>
+        </div>
+        <div class="filter-section">
+          <h4>Subject Area</h4>
+          <ul>
+            <li><input type="checkbox" class="filter-checkbox" value="Computer Science"> Computer Science</li>
+            <li><input type="checkbox" class="filter-checkbox" value="Business"> Business</li>
+            <li><input type="checkbox" class="filter-checkbox" value="Medicine"> Medicine</li>
+          </ul>
+        </div>
+      </aside>
+      <section id="college-grid">
+        <!-- Card 1 -->
+        <div class="college-card" data-country="United States" data-course="Computer Science Business">
+          <img src="/images/cambridge.jpg" alt="Cambridge University" />
+          <div class="info">
+            <h3>Cambridge University</h3>
+            <p>Cambridge, MA, United States</p>
+            <p>$56,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Business</span>
+              <span>United States</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.cam.ac.uk/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="cambridge" data-title="Cambridge University"
+              data-image="/images/cambridge.jpg" data-description="Cambridge, MA, United States $56,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="college-card" data-country="United Kingdom" data-course="Business Medicine">
+          <img src="/images/london.jpg" alt="Imperial College London" />
+          <div class="info">
+            <h3>Imperial College London</h3>
+            <p>London, England</p>
+            <p>$45,000/year</p>
+            <div class="tags">
+              <span>Business</span>
+              <span>Medicine</span>
+              <span>United Kingdom</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.imperial.ac.uk/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="imperial_college" data-title="Imperial College London"
+              data-image="/images/london.jpg" data-description="London, England $45,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="college-card" data-country="United States" data-course="Computer Science Business Medicine">
+          <img src="/images/harvard.webp" alt="Harvard University" />
+          <div class="info">
+            <h3>Harvard University</h3>
+            <p>Cambridge, Massachusetts</p>
+            <p>$78,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Business</span>
+              <span>Medicine</span>
+              <span>United States</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.harvard.edu/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="harvard" data-title="Harvard University"
+              data-image="/images/harvard.webp" data-description="Cambridge, Massachusetts $78,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="college-card" data-country="Australia" data-course="Business">
+          <img src="/images/monash.jpeg" alt="Monash University" />
+          <div class="info">
+            <h3>Monash University</h3>
+            <p>Melbourne</p>
+            <p>$43,000/year</p>
+            <div class="tags">
+              <span>Business</span>
+              <span>Australia</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.monash.edu/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="monash" data-title="Monash University"
+              data-image="/images/monash.jpeg" data-description="Melbourne $43,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="college-card" data-country="Australia" data-course="Computer Science">
+          <img src="/images/queensland.jpg" alt="University of Queensland" />
+          <div class="info">
+            <h3>University of Queensland</h3>
+            <p>Brisbane, Australia</p>
+            <p>$37,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Australia</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.uq.edu.au/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="uq" data-title="University of Queensland"
+              data-image="/images/queensland.jpg" data-description="Brisbane, Australia $37,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="college-card" data-country="Canada" data-course="Medicine">
+          <img src="/images/mcgill.jpg" alt="McGill University" />
+          <div class="info">
+            <h3>McGill University</h3>
+            <p>Montreal, Canada</p>
+            <p>$45,000/year</p>
+            <div class="tags">
+              <span>Medicine</span>
+              <span>Canada</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.mcgill.ca/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="mcgill" data-title="McGill University"
+              data-image="/images/mcgill.jpg" data-description="Montreal, Canada $45,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 7 -->
+        <div class="college-card" data-country="Canada" data-course="Computer Science Business Medicine">
+          <img src="/images/simon.jpg" alt="Simon Fraser University" />
+          <div class="info">
+            <h3>Simon Fraser University</h3>
+            <p>Burnaby, Canada</p>
+            <p>$25,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Business</span>
+              <span>Medicine</span>
+              <span>Canada</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.sfu.ca/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="simon" data-title="Simon Fraser University"
+              data-image="/images/simon.jpg" data-description="Burnaby, Canada $25,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 8 -->
+        <div class="college-card" data-country="Canada" data-course="Computer Science Business">
+          <img src="/images/ottawa.webp" alt="University Of Ottawa" />
+          <div class="info">
+            <h3>University Of Ottawa</h3>
+            <p>Ottawa, Canada</p>
+            <p>$60,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Business</span>
+              <span>Canada</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.uottawa.ca/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="ottawa" data-title="University Of Ottawa"
+              data-image="/images/ottawa.webp" data-description="Ottawa, Canada $60,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 9 -->
+        <div class="college-card" data-country="India" data-course="Computer Science Business">
+          <img src="/images/madras.jpeg" alt="University Of Madras" />
+          <div class="info">
+            <h3>University Of Madras</h3>
+            <p>Chennai, Tamil Nadu, India</p>
+            <p>$30,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Business</span>
+              <span>India</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.unom.ac.in/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="madras" data-title="University Of Madras"
+              data-image="/images/madras.jpeg" data-description="Chennai, Tamil Nadu, India $30,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 10 -->
+        <div class="college-card" data-country="India" data-course="Computer Science Business Medicine">
+          <img src="/images/kanpur.jpeg" alt="IIT Kanpur" />
+          <div class="info">
+            <h3>IIT Kanpur</h3>
+            <p>Kanpur, UP, India</p>
+            <p>$10,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Business</span>
+              <span>Medicine</span>
+              <span>India</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.iitk.ac.in/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="kanpur" data-title="IIT Kanpur" data-image="/images/kanpur.jpeg"
+              data-description="Kanpur, UP, India $10,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 11 -->
+        <div class="college-card" data-country="India" data-course="Computer Science Business">
+          <img src="/images/vit.jpg" alt="Vellore Institute of Technology" />
+          <div class="info">
+            <h3>Vellore Institute of Technology</h3>
+            <p>Vellore, Tamil Nadu, India</p>
+            <p>$23,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Business</span>
+              <span>India</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://vit.ac.in/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="vit" data-title="Vellore Institute of Technology"
+              data-image="/images/vit.jpg" data-description="Vellore, Tamil Nadu, India $23,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+        <!-- Card 12 -->
+        <div class="college-card" data-country="India" data-course="Computer Science Business">
+          <img src="/images/bmu.jpeg" alt="BML Munjal University" />
+          <div class="info">
+            <h3>BML Munjal University</h3>
+            <p>Kapriwas, Gurugram, Haryana, India</p>
+            <p>$45,000/year</p>
+            <div class="tags">
+              <span>Computer Science</span>
+              <span>Business</span>
+              <span>India</span>
+              <span class="more">+2 more</span>
+            </div>
+            <button class="visit-btn" onclick="window.open('https://www.bmu.edu.in/')">Visit Site ➚</button>
+            <button class="save-btn" data-college-id="bmu" data-title="BML Munjal University"
+              data-image="/images/bmu.jpeg" data-description="Kapriwas, Gurugram, Haryana, India $45,000/year">
+              ★ Save
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="/browse_colleges.js"></script>
+  <script>
+    // Save card feature
+    document.querySelectorAll('.save-btn').forEach(button => {
+      button.addEventListener('click', async () => {
+        const collegeId = button.dataset.collegeId;
+        const cardData = {
+          title: button.dataset.title,
+          image: button.dataset.image,
+          description: button.dataset.description
+        };
+        const response = await fetch('/save-card', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ collegeId, cardData }),
+        });
+        if (response.ok) {
+          button.textContent = 'Saved!';
+          button.disabled = true;
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

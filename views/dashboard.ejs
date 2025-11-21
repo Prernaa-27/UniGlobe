@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   
+  <meta charset="UTF-8">
+   
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | UniGlobe</title>
+   
+  <link rel="stylesheet" href="/style.css">
+   
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <a href="/" class="logo">🌍 Uniglobe</a>
+        <div class="tagline">
+            <p><strong>Discover.</strong> Learn. Belong.</p>
+            <span class="icon">🎓</span>
+          </div>
+      </header>
+
+    <main class="main-content">
+        <div class="welcome-section">
+            <h1>Welcome Back, <span>User!</span></h1>
+            <% if (savedCards.length> 0) { %>
+                <div class="grid">
+                    <% savedCards.forEach(data=> { %>
+                        <div class="college-card">
+                            <img src="<%= data.cardData.image %>" alt="<%= data.cardData.title %>">
+                            <h2>
+                <%= data.cardData.title %>
+              </h2>
+                            <p>
+                <%= data.cardData.description %>
+              </p>
+                            <button class="remove-btn" data-college-id="<%= data.collegeId %>">Remove</button>
+                          </div>
+                      <% }) %>
+                      </div>
+              <% } else { %>
+                  <p><em>You have no saved colleges</em></p>
+                <% } %>
+                </div>
+      </main>
+
+    <footer class="footer">
+        <nav>
+            <a href="/">Home</a>
+            <a href="/browse-colleges">Browse Colleges</a>
+            <a href="/dashboard" class="active">Dashboard</a>
+            <a href="/community">Community</a>
+            <a href="/contact">Contact Us</a>
+          </nav>
+      </footer>
+   
+  <script>
+    document.querySelectorAll('.remove-btn').forEach(btn => {
+      btn.addEventListener('click', async function () {
+        const collegeId = btn.dataset.collegeId;
+        await fetch('/remove-card', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ collegeId })
+        });
+        btn.closest('.college-card').remove();
+      });
+    });
+  </script>
+</body>
+
+</html>
